@@ -1,9 +1,0 @@
-{
-  "name": "Cadeau souvenir",
-  "short_name": "Souvenir",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#100d17",
-  "theme_color": "#190d1d"
-}
